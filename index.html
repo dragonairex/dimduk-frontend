@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>點讀 | dimduk</title>
+    <meta name="description" content="同朕check吓廣東話呢個字點讀">
+    <meta name="keywords" content="Cantonese, Chinese Character Database, 粵語審音配詞字庫, HKSCS, 香港增補字符集—2016, CNS11643中文標準交換碼全字庫">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=11">
+    <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="app">
+    <main class="main">
+        <div class="form">
+            <label><input
+                    id="charInput"
+                    maxlength="2"
+                    placeholder="呢隻字"
+                    autocomplete="off"
+                    autocapitalize="off"
+                    spellcheck="false"
+            /></label>
+            <button id="searchBtn">點讀</button>
+        </div>
+
+        <div id="result" class="result"></div>
+    </main>
+
+    <footer class="footer">
+        <p>參考：<a href="https://humanum.arts.cuhk.edu.hk/Lexis/lexi-can/" target="_blank">粵語審音配詞字庫</a>｜<a href="https://www.ccli.gov.hk/tc/hkscs/what_is_hkscs.html" target="_blank">香港增補字符集</a>｜<a href="https://www.cns11643.gov.tw" target="_blank">全字庫CNS11643</a></p>
+    </footer>
+</div>
+
+<script src="./app.js"></script>
+</body>
+</html>
